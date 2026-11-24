@@ -3,6 +3,8 @@
 
 # <img src="assets/icons/door-open.svg" width="32" height="32" alt=""> TMadeAlex · the reading room, for visitors
 
+**TMade Alex**, in his own words: "Futures Trader | Streamer and Host of TMade" ([Instagram](https://www.instagram.com/tmadealex/), read 2026-11-23). His community is TRADERMADE, at [whop.com/tradermade](https://whop.com/tradermade). This home on GitHub, TMadeAlex, is kept for him.
+
 *Only the pages an owner of this home has chosen to share.*
 
 Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a member of TMade Alex's TRADERMADE community, so that the home is ready whenever TMade Alex wants it. What stays here is TMade Alex's to decide.
@@ -16,9 +18,9 @@ Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticst
 
 ## <img src="assets/icons/compass.svg" width="24" height="24" alt=""> TL;DR
 
-1. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [tmadealex.github.io/reading-room-public](https://tmadealex.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
-2. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone.
-3. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **Whose home this is.** TMadeAlex is kept for TMade Alex: in his own words, "Futures Trader | Streamer and Host of TMade" ([Instagram](https://www.instagram.com/tmadealex/), read 2026-11-23). His community is TRADERMADE, at [whop.com/tradermade](https://whop.com/tradermade). Nothing on this page speaks for him.
+1. <img src="assets/icons/user-round.svg" width="16" height="16" alt=""> **Whose home this is.** TMadeAlex is kept for TMade Alex: in his own words, "Futures Trader | Streamer and Host of TMade" ([Instagram](https://www.instagram.com/tmadealex/), read 2026-11-23). His community is TRADERMADE, at [whop.com/tradermade](https://whop.com/tradermade). Nothing on this page speaks for him.
+2. <img src="assets/icons/eye.svg" width="16" height="16" alt=""> **Read it at [tmadealex.github.io/reading-room-public](https://tmadealex.github.io/reading-room-public/).** The front page lists every page that has been shared here, and shows the door to the members' room.
+3. <img src="assets/icons/circle-dashed.svg" width="16" height="16" alt=""> **Nothing has arrived yet** if this page and the front page are the only ones here. Nothing is listed, and nothing is waiting on anyone.
 
 ## <img src="assets/icons/key-round.svg" width="24" height="24" alt=""> The members' room
 
