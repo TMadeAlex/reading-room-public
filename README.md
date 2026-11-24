@@ -7,7 +7,7 @@
 
 *Only the pages an owner of this home has chosen to share.*
 
-Set up as a gift by Christopher W ([@drasticstatic](https://github.com/drasticstatic)), a member of TMade Alex's TRADERMADE community, so that the home is ready whenever TMade Alex wants it. What stays here is TMade Alex's to decide.
+Set up as a gift by a member of TMade Alex's TRADERMADE community, so that the home is ready whenever TMade Alex wants it. What stays here is TMade Alex's to decide.
 
 [![Open the reading room](https://img.shields.io/badge/open-the_reading_room-34d4d8?style=flat-square)](https://tmadealex.github.io/reading-room-public/)
 ![Kind](https://img.shields.io/badge/Kind-public_room-0c1719?style=flat-square)
