@@ -10,6 +10,9 @@
 <meta name="description" content="The public reading room of TMadeAlex on GitHub: only the pages an owner has chosen to share. Members read everything in the private room.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light dark">
+<!-- Up and down, and the small bar at the foot (my-template patterns/up-and-down; the files are kept unchanged). -->
+<link rel="stylesheet" href="assets/nav/nav.css">
+<link rel="stylesheet" href="assets/nav/bar.css">
 <style>
   :root { --bg:#f4fcfc; --card:#ffffff; --ink:#0c1719; --soft:#3d5f61; --line:#c5ecee; --accent:#1b6f72; --hot:#249094; --tint:#e6fafa; }
   @media (prefers-color-scheme: dark) {
@@ -38,6 +41,8 @@
   .muted { color: var(--soft); font-size: .92rem; }
   footer { margin-top: 40px; color: var(--soft); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 14px; }
   @media (prefers-reduced-motion: no-preference) { .card, ul.files li { transition: transform .15s ease; } .card:hover, ul.files li:hover { transform: translateY(-2px); } }
+  /* The small bar at the foot, and the two round buttons in it: this room's own colors. */
+  :root { --nav-width: 860px; --cookie-size: 0px; --cookie-bg: var(--card); --cookie-ink: var(--ink); --cookie-muted: var(--soft); --cookie-rule: var(--line); --cookie-accent: var(--accent); --cookie-focus: var(--hot); }
 </style>
 </head>
 <body>
@@ -83,6 +88,14 @@
     Code MIT, words CC BY-SA 4.0; the name on the door belongs to the person it is kept for. Icons: Lucide (ISC). Kept by the drasticstatic lab.
   </footer>
 </main>
+<nav class="foot-bar" aria-label="Always at hand">
+  <div class="foot-links">
+    <a href="https://tmadealex.github.io/">Front page</a>
+    <a href="https://tmadealex.github.io/changelog-astro-public/">AstroLog</a>
+    <a href="https://github.com/TMadeAlex">On GitHub</a>
+  </div>
+</nav>
+<script src="assets/nav/nav.js" data-into=".foot-bar" data-line=".foot-bar"></script>
 <script>
 (function () {
   var box = document.getElementById('shared');
